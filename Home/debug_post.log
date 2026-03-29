@@ -1,0 +1,121 @@
+=== 2026-01-13 06:19:14 ===
+POST Data:
+Array
+(
+    [nomor] => 070 / 0004 – Bakesbangpol
+    [berdasarkan_surat_dari] => Wakil Dekan Bidang Akademik Sekolah Vokasi Program Studi Teknologi dan Manajeman Pembenihan Ikan Institut Pertanian Bogor 
+    [nomor_surat_dari] => 30648/IT3.S3/PK.01.06/M/B/2025
+    [perihal_surat_dari] => Permohonan Kunjungan Praktikum 
+    [nama] => Array
+        (
+            [0] => nana
+            [1] => Nayla Qathrun Nada Firmansah
+            [2] => Siti Ellyssa
+            [3] => Nasywa Alya Anindy
+            [4] => Ijah Lani
+        )
+
+    [pengenal_type] => Array
+        (
+            [0] => NPM
+            [1] => NIM
+            [2] => NIK
+            [3] => NIS
+            [4] => NPM
+        )
+
+    [nomor_pengenal] => Array
+        (
+            [0] => jk0000
+        )
+
+    [npm] => Array
+        (
+            [0] => 0000k
+            [1] => jk0000
+            [2] => 00999
+            [3] => 09888
+        )
+
+    [telepon] => 0813 7746 0088 
+    [pekerjaan] => Pelajar/Mahasiswa
+    [alamat] => hghgh
+    [peserta] => 5 Orang
+    [keperluan] => cbc
+    [lokasi] => Kota Bogor
+    [lembaga] => Dinas Kependudukan dan Pencatatan Sipil 
+    [tanggal_berlaku] => 2026-01-14
+)
+
+FILES Data:
+Array
+(
+    [file_permohonan] => Array
+        (
+            [name] => TUGAS REMEDIAL IOT P8.pdf
+            [full_path] => TUGAS REMEDIAL IOT P8.pdf
+            [type] => application/pdf
+            [tmp_name] => D:\XAMPP\htdocs\xampp\tmp\php51C8.tmp
+            [error] => 0
+            [size] => 89952
+        )
+
+)
+
+
+=== 2026-01-13 06:20:33 ===
+POST Data:
+Array
+(
+    [nomor] => 070 / 0004 – Bakesbangpol
+    [berdasarkan_surat_dari] => Wakil Dekan Bidang Akademik Sekolah Vokasi Program Studi Teknologi dan Manajeman Pembenihan Ikan Institut Pertanian Bogor 
+    [nomor_surat_dari] => 30648/IT3.S3/PK.01.06/M/B/2025
+    [perihal_surat_dari] => Permohonan Kunjungan Praktikum 
+    [nama] => Array
+        (
+            [0] => nana
+            [1] => Nayla Qathrun Nada Firmansah
+        )
+
+    [pengenal_type] => Array
+        (
+            [0] => NPM
+            [1] => NPM
+        )
+
+    [nomor_pengenal] => Array
+        (
+            [0] => jk0000
+        )
+
+    [npm] => Array
+        (
+            [0] => 0000k
+        )
+
+    [telepon] => 0813 7746 0088 
+    [pekerjaan] => Pelajar/Mahasiswa
+    [alamat] => vhvh
+    [peserta] => 5 Orang
+    [keperluan] => bvbv
+    [lokasi] => Kota Bogor
+    [lembaga] => Dinas Kependudukan dan Pencatatan Sipil 
+    [tanggal_berlaku] => 2026-01-14
+)
+
+FILES Data:
+Array
+(
+    [file_permohonan] => Array
+        (
+            [name] => TUGAS REMEDIAL IOT P8.pdf
+            [full_path] => TUGAS REMEDIAL IOT P8.pdf
+            [type] => application/pdf
+            [tmp_name] => D:\XAMPP\htdocs\xampp\tmp\php879A.tmp
+            [error] => 0
+            [size] => 89952
+        )
+
+)
+
+
